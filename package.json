@@ -1,0 +1,25 @@
+{
+  "name": "mallikarjun-portfolio",
+  "version": "6.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env node_modules/vite/bin/vite.js",
+    "build": "vite build",
+    "preview": "vite preview",
+    "build:offline": "node scripts/build-offline.mjs",
+    "start": "node --env-file-if-exists=.env server/index.js",
+    "test": "node --test tests/*.test.js",
+    "check": "node --check src/main.js && node --check src/profile.js && node --check server/services.js && node --check server/resume-editor.js"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "vite": "^7.0.0"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}
